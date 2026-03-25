@@ -223,3 +223,12 @@ find -name footer.jpeg
 mv ./images/footer.jpeg client/assets/images
 find
 rmdir images
+ls --color=auto
+ls --color=auto images
+rm images/background.jpeg
+rmdir images/background.jpeg
+rmdir ./images/background.jpeg
+ls --color=auto
+cd images
+ls --color=auto
+rm background.jpg
