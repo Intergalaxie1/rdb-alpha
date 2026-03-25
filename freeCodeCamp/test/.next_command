@@ -166,3 +166,4 @@ cd client
 cd ..
 mkdir client/src
 mv index.html client/src
+find
