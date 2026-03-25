@@ -75,3 +75,7 @@ cd ..
 cd node_modules
 ls --color=auto
 cd ..
+pwd
+cd ..
+cd node_modules
+cd ../..
