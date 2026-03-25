@@ -93,3 +93,4 @@ ls --color=auto
 rm index.js
 touch index.js
 touch .gitignore
+ls --color=auto
