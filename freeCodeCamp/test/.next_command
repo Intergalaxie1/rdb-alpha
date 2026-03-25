@@ -320,3 +320,4 @@ find -name toms-website
 find toms-website
 ls --color=auto
 find website-boilerplate
+clear
