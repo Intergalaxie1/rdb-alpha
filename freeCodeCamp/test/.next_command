@@ -65,3 +65,5 @@ more license
 more LICENSE-MIT
 clear
 ls --color=auto
+cd source
+cd src
