@@ -160,3 +160,4 @@ mv lato.ttf fonts
 mv menlo.fonts fonts
 mv menlo.font fonts
 mv menlo.otf fonts
+find
