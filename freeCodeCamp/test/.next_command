@@ -115,3 +115,7 @@ mkdir freeCodeCamp.svg
 rm freeCodeCamp.svg
 rm -rf freeCodeCamp.svg
 touch freeCodeCamp.svg
+pwd
+npm test
+clear
+ls --color=auto
