@@ -90,3 +90,5 @@ touch index.js
 touch index.html
 touch styles.css
 ls --color=auto
+rm index.js
+touch index.js
