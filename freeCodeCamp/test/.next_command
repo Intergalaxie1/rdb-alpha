@@ -279,3 +279,4 @@ ls --color=auto client
 ls --color=auto client/assets
 touch ./client/assets/fonts/roboto-bold.woff
 touch ./client/assets/fonts/roboto-light.woff
+find ./client/assets/fonts
