@@ -119,3 +119,4 @@ pwd
 npm test
 clear
 ls --color=auto
+mkdir images
