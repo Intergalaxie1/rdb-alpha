@@ -107,3 +107,5 @@ touch roboto.font
 touch lato.font
 touch menlo
 touch menlo.font
+rm menlo
+ls --color=auto
