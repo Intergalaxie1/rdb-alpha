@@ -98,3 +98,4 @@ help ls
 ls --color=auto --help
 ls --color=auto
 ls --color=auto -a
+cd .
