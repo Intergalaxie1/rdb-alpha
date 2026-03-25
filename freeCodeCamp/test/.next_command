@@ -287,3 +287,6 @@ rm -rf fonts
 ls --color=auto
 rmdir --help
 rm --help
+mkdir fonts
+rm -rf fonts
+rm -r fonts
