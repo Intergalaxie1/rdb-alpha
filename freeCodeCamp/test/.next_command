@@ -111,3 +111,7 @@ rm menlo
 ls --color=auto
 touch CodeAlly.svg
 touch CodeRoad.svg
+mkdir freeCodeCamp.svg
+rm freeCodeCamp.svg
+rm -rf freeCodeCamp.svg
+touch freeCodeCamp.svg
