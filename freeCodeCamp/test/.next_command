@@ -162,3 +162,6 @@ mv menlo.font fonts
 mv menlo.otf fonts
 find
 mkdir client
+cd client
+cd ..
+mkdir client/src
