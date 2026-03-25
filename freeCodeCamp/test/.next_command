@@ -181,3 +181,4 @@ find
 cd client
 mkdirassets
 mkdir assets
+cd assets
