@@ -109,3 +109,4 @@ touch menlo
 touch menlo.font
 rm menlo
 ls --color=auto
+touch CodeAlly.svg
