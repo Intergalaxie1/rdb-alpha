@@ -236,3 +236,24 @@ cd ..
 rmdir website
 rmdir images
 ls --color=auto
+ls --color=auto
+find -name assets
+mkdir icons ./client/assets
+mkdir ./client/assets icons
+ls --color=auto
+ls --color=auto icons
+rm icons
+rmdir icons
+ls --color=auto
+mkdir icons client/assets
+rmdir icons
+ls --color=auto
+find client
+cd client
+ls --color=auto
+cd assets
+ls --color=auto
+cd ../../..
+cd website
+ls --color=auto
+mkdir ./client/assets/icons
