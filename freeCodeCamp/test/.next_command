@@ -235,3 +235,4 @@ rm background.jpg
 cd ..
 rmdir website
 rmdir images
+ls --color=auto
