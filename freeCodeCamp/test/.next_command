@@ -88,3 +88,4 @@ ls --color=auto
 echo hello website
 touch index.js
 touch index.html
+touch styles.css
