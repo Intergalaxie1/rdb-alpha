@@ -290,3 +290,4 @@ rm --help
 mkdir fonts
 rm -rf fonts
 rm -r fonts
+ls --color=auto
