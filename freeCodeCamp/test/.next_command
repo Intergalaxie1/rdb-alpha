@@ -266,3 +266,15 @@ mv freeCodeCamp.svg ./client/assets/icons
 find
 ls --color=auto
 mkdir ./client/assets/fonts
+touch
+ls --color=auto
+touch ./fonts/roboto-bold.woff
+ls --color=auto
+cd fonts
+ls --color=auto
+rm roboto-bold.woff
+cd ..
+ls --color=auto
+ls --color=auto client
+ls --color=auto client/assets
+touch ./client/assets/fonts/roboto-bold.woff
