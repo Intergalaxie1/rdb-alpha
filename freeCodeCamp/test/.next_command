@@ -291,3 +291,4 @@ mkdir fonts
 rm -rf fonts
 rm -r fonts
 ls --color=auto
+touch package.json
